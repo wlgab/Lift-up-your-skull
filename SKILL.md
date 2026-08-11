@@ -30,7 +30,7 @@ metadata:
 - 术语意译 = 事故。`SSL 握手` 绝不可作 `执手之礼`；`IPv4`、`pytest`、`SSLV3_ALERT_HANDSHAKE_FAILURE` 等一律原文。
 - 空间让位精确：文言省字若须牺牲细节，宁可白话补足，勿砍信息。
 - 省略需有上下文兜底：短篇可省，长篇勿省（歧义累积）。
-- 记忆条目（memory）默认白话：短文本、检索依赖关键词，白话最稳；文言仅可点缀，不作主体。
+- 记忆条目（memory，含用户档案）文白混用：叙述概述文言，事实细节白话；因记忆每轮注入系统提示，省字即省 token（本地存储虽无成本，注入成本实存）。
 
 **实证注**：上文"省 ~31%"之数据，样本为技能叙述正文（不含代码块与 frontmatter），UTF-8 字节计，三版信息量近似等价。
 
@@ -67,7 +67,7 @@ metadata:
 > 先装 pytest + pytest-asyncio（**不装的话异步测试会全部失败，别误判成代码问题**）。
 
 **原文**（命令）：
-> `taskkill /pid <gateway_pid> /T /F` · `wscript.exe $HERMES_HOME\gateway-service\Hermes_Gateway.vbs`
+> `taskkill /pid <gateway_pid> /T /F` · `wscript.exe D:\Hermes\gateway-service\Hermes_Gateway.vbs`
 
 ## 自检清单（Checklist，完稿前逐条过）
 
