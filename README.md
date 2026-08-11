@@ -6,6 +6,27 @@
 > 实测：同一内容三版对比（UTF-8），文白混用与全文言同样省 ~31% 空间，
 > 精确性却接近全白话 —— 两头便宜皆占。
 
+## 智能体使用说明（Agent Usage）
+
+本规范**本质是给智能体用的** —— 安装为技能后，agent 撰写/改写技能、记忆、长文档时自动遵循。
+
+**安装为技能**：
+
+| 平台 | 安装位置 |
+|---|---|
+| Hermes | `$HERMES_HOME/skills/creative/wenbai-mixed-style/` |
+| Claude Code | `~/.claude/skills/wenbai-mixed-style/` |
+| OpenClaw | `~/.openclaw/skills/wenbai-mixed-style/` |
+| 任意平台 | 将 `SKILL.md` + `scripts/` 放入技能目录即可 |
+
+**使用流程**：
+1. agent 撰写/改写技能或记忆时，按 frontmatter `description` 触发加载本规范
+2. 依"三体分工"表分配文体（叙述文言、细节白话、术语原文）
+3. 机械自检：`python scripts/check_style.py <SKILL.md路径>`
+4. 依 SKILL.md 内"自检清单"人工复核风格项（术语未动 / 警告白话 / 省略兜底）
+
+仓库根目录含 **AGENTS.md** —— agent 克隆仓库后自动读取其中指引，无需人工说明。
+
 ## 三体分工
 
 | 内容类型 | 用哪种 | 缘何 |
