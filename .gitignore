@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 本仓库补充
+.DS_Store
+Thumbs.db
+tmp/
